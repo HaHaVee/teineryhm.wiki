@@ -1,6 +1,7 @@
 # Rühma nr 2 koduleht
+Tere tulemast Tartu Ülikooli aine Veebirakenduste loomine 2018/2019 S 2. rühma grupi nr. 2 kodulehele.
 ## Meie eesmärgist
-Tere tulemast Tartu Ülikooli aine Veebirakenduste loomine 2018/2019 S 2. rühma grupi nr. 2 kodulehele. Selle aine raames loome start-up SecureBadger'ile veebirakendust. Rakenduse põhieesmärgiks oleks üürniku ja omaniku vahelise lepingu loomine, et tagada mõlemale osapoolele südamerahu ning kindlustatus.
+Selle aine raames loome start-up SecureBadger'ile veebirakendust. Rakenduse põhieesmärgiks oleks üürniku ja omaniku vahelise lepingu loomine, et tagada mõlemale osapoolele südamerahu ning kindlustatus.
 
 ## Meist
 Oleme kolm Tartu Ülikooli informaatika eriala bakalaureuse kraadi teise aasta tudengit. Ühel meist on veebirakenduste loomises taust olemas ja ülejäänud on täiesti algajad. 
