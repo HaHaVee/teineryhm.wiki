@@ -28,7 +28,7 @@ Iga rühmaliige panustab võrdselt, umbes kuue EAP mahus.
 ### Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?
 Aega saavad kõik panustada võrdselt nii semestri alguses kui lõpus. Hakkame vähemalt kord nädalas kokku tulema ja projekti koos arendama.
 
-##Kasutatavad võtted ning kuidas kavatseme vähemalt 50. punkti saada
+## Kasutatavad võtted ning kuidas kavatseme vähemalt 50. punkti saada
 
 * Enne võtteid juba vähemalt 14 p.
 * 1 p võtted, kokku 8:
