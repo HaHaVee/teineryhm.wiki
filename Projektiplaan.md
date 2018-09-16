@@ -32,21 +32,22 @@ Aega saavad kõik panustada võrdselt nii semestri alguses kui lõpus. Hakkame v
 
 * Enne võtteid maksimaalselt 14 p kahest esimesest etapist.
 * 1 p võtted, kokku 8:
-Andmete salvestamine andmebaasi
-Andmebaasi andmete esitamine (sh. JOIN lause)
-Agregeeritud andmete esitamine
-Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka 
-Leheosade hilisem laadimine
-interaktiivne ehk rakendusesisene abiinfo
-Automaatteavitus
+Andmete salvestamine andmebaasi, 
+Andmebaasi andmete esitamine (sh. JOIN lause),
+Agregeeritud andmete esitamine,
+Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka, 
+Leheosade hilisem laadimine,
+interaktiivne ehk rakendusesisene abiinfo,
+Automaatteavitus,
 Faililaadimisevorm
 * 2 p võtted, kokku 3:
-Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
-mitmekeelne kasutajaliides
+Võrguühenduseta kasutatav vähemalt osa funktsionaalsust,
+mitmekeelne kasutajaliides,
 Otsingumootoritele optimeerimine
 * 3 p võtted, kokku 2:
-Autentimine (ID-kaart või Smart ID)
+Autentimine (ID-kaart või Smart ID),
 SSL kasutamine
 * kuues etapp 18 p
+
 Sisse jäid arvestamata vahetulemuste puhul kontrollitavad punktid. 
 
