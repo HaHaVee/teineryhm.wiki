@@ -8,6 +8,6 @@ Oleme kolm Tartu Ülikooli informaatika eriala bakalaureuse kraadi teise aasta t
 ### Hans Henrik Viinalass
 Olen noor. Olen noor. Olen noor. Olen noor.
 ### Janna-Liina Leemets
-Üritan ellu jääda.
+Üritan ellu jääda ning selle jooksul ka areneda.
 ### Richard Õnnis
 Ei ole varasemat kogemust veebirakenduste loomisega aga olen innukas, motiveeritud, hea suhtlemisoskusega tudeng, kes tahab sellest ainest võtta maksimumi. Olen nagu švamm.
