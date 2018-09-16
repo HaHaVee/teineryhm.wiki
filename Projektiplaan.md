@@ -2,8 +2,8 @@
 
 ## Tehnoloogiad
 
-Kodeerimiskeeltest kasutame HTML, CSS, Javascripti, JQuery.
-Tehnoloogiatest kasutame Git-i, Github-i (Desktop), Sublime Texti, Node.JS, Express, Amazoni DynamoDB, noSQL, Bootstrap, EJS, Krita/Adobe PS, Rest.
+Kodeerimiskeeltest kasutame HTML-i, CSS-i, Javascripti, JQueryt.
+Tehnoloogiatest kasutame Git-i, Github-i (Desktop), Sublime Texti, Node.JS, Expressi, Amazoni DynamoDB, Bootstrapi, EJS-i, Krita/Adobe PS, Resti.
 
 ## Meeskonna ja rolli kirjeldus
 
@@ -14,7 +14,7 @@ Hetkel tegelevad kõik liikmed kõigega, sest ilma kõike kogemata ei ole võima
 Antud hetkel Janna tegeleb firmaga suhtlemisega, Hans tiimi juhendamisega ja õpetamisega, Richard õpib keeli. 
 
 ### Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt? 
-Välimusele pühendub rohkem Janna ning Hans, loogikale Hans ja Richard. 
+Välimusele pühendub rohkem Janna ning loogikale Hans ja Richard. 
 
 ### Kes on projekti juht? Või eksperimenteerite ilma juhita? 
 Hans Henrik Viinalass on meie projekti juht.
