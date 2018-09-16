@@ -30,7 +30,7 @@ Aega saavad kõik panustada võrdselt nii semestri alguses kui lõpus. Hakkame v
 
 ## Kasutatavad võtted ning kuidas kavatseme vähemalt 50. punkti saada
 
-* Enne võtteid juba vähemalt 14 p.
+* Enne võtteid maksimaalselt 14 p kahest esimesest etapist.
 * 1 p võtted, kokku 8:
 Andmete salvestamine andmebaasi
 Andmebaasi andmete esitamine (sh. JOIN lause)
