@@ -5,3 +5,4 @@
 * Autoriseerimine: Ainult registreeritud kasutajad saavad näha lehte [/saladus](https://blooming-mesa-29689.herokuapp.com/saladus).
 * Autentimine: Meie kasutajad ei saa veel Facebooki ega Google'i kasutajaga registreerida/sisse logida, kuid õige pea lisame ka selle võimaluse.
 * Andmete salvestamine andmebaasi: Kasutajate registreerimine ja sisse logimine nõuab andmete salvestamist andmebaasi.
+* Mitmekeelne kasutajaliides: Eestikeelne lehht on olemas aga sellele pole veel ligipääsu.
