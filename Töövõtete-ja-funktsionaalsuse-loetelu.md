@@ -6,3 +6,4 @@
 * Autentimine: Meie kasutajad ei saa veel Facebooki ega Google'i kasutajaga registreerida/sisse logida, kuid õige pea lisame ka selle võimaluse.
 * Andmete salvestamine andmebaasi: Kasutajate registreerimine ja sisse logimine nõuab andmete salvestamist andmebaasi.
 * Mitmekeelne kasutajaliides: Eestikeelne lehht on olemas aga sellele pole veel ligipääsu.
+* Meldimine: Kui kasutaja tahab minna "/saladus", siis ilmub kõigepealt sisse logimise lehekülg. Seejärel suunatekse kasutaja lehele "/saladus".
