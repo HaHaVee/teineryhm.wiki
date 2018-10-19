@@ -7,3 +7,4 @@
 * Andmete salvestamine andmebaasi: Kasutajate registreerimine ja sisse logimine nõuab andmete salvestamist andmebaasi.
 * Mitmekeelne kasutajaliides: Eestikeelne lehht on olemas aga sellele pole veel ligipääsu.
 * Meldimine: Kui kasutaja tahab minna "/saladus", siis ilmub kõigepealt sisse logimise lehekülg. Seejärel suunatekse kasutaja lehele "/saladus".
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele: esilehel üritades järgmisele lehele minna välju täitmata tuleb error, edasi ei lasta enne kõikide täitmist
