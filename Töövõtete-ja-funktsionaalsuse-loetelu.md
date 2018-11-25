@@ -15,3 +15,7 @@
 * Autentimine: Google autentimine on töökorras.
 * Veebilehel sisu esitamine kaardil: Tartu parkimistsoonide kaart.
 * Otsingumootorile optimeerimine: Igal lehel peab on sisukas pealkiri, määratletud keel (atribuut lang), päises toodud lehe kirjeldus ja võtmesõnad (element <meta>), lingid rakenduses omavad sisulist (viidatavat lehte kirjeldavat) teksti sisus ja alt atribuudis, juurlehel on päise kirjeldatud seosed alamlehtede ja eri keelte/kultuuride versioonidele (element <link> erinevad atribuudiga rel märgitud suhted). Lehekülje semantiline info on märgendatud schema.org nõudeid järgides. Olemas on ka sitemap.xml ja robots.text.
+
+## Etapp 5
+
+* Automaatteavitus: hetkeversioon meili ei saada, sest temaga pole veel õige meilikonto seotud, kuid funktsionaalsus ise parooli ja konto lisamisel saadab meili üürnikule ning kutsub ta allkirjastama.
