@@ -20,4 +20,4 @@
 
 * Automaatteavitus: hetkeversioon meili ei saada, sest temaga pole veel õige meilikonto seotud, kuid funktsionaalsus ise parooli ja konto lisamisel saadab meili üürnikule ning kutsub ta allkirjastama.
 * Lisatud Google Analytics, mis jälgib veebilehe statistikat
-*SmartID-ga autentimine: /fourth lehel alla riigiks EE sisestades ja näiteks testisikukoodi 10101010005 kasutades tuleb staatus isLoggedIn, ehk logimine/autentimine õnnestus.
+* SmartID-ga autentimine: /fourth lehel alla riigiks EE sisestades ja näiteks testisikukoodi 10101010005 kasutades tuleb staatus isLoggedIn, ehk logimine/autentimine õnnestus.
