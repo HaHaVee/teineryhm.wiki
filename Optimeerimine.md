@@ -22,7 +22,7 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 
 **Mida võeti kasutusele:**
 * Lisasin Bootstrapi ja Jquery JS failidele async omaduse, sest nad ei ole lehte algselt laadides vajalikud, vaid alles tulevad kasutuse käigus mängu. Seega ei pea leht ootama nende järel alguses. Ka CSS-s eemaldasin mõttetuid ridu, kui võimalik, eraldasin media CSS-i eraldi faili, et ei peaks neid ridu läbima iga lehe laadimisel. (2)
-* Eemaldasin kasutamata Bootstrapi CSS faili, sest see oli märkamata jäänud ja pikendas lehe laadimisaega. (4)
+* Ei eemaldanud Bootstrapi CSS faili, sest tegelikkuses määrab see enamuse lehe välimusest. (4)
 * 
  
 
