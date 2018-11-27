@@ -1,4 +1,4 @@
-###Veebirakenduse optimeerimine
+## Veebirakenduse optimeerimine
 
 Kirjas rakenduse optimeerimise eelsed näitajad (alla laetavate elementide arv, alla laetud elementide mahud, järjekord ja nende alla laadimiseks kulunud aeg). Nendele lisaks võiksid olla toodud ka mõned agregaatnäitajad (nt. PageSpeed indeks, lehe esitamiseks kulunud aeg).
 Kirjas lahendused, mida soovitati kasutada lehe optimeerimiseks või mille kasutamist kaaluti optimeerimise käigus.
@@ -16,11 +16,12 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 
 **Mida soovitati teha:**
 * Reduce server response times (TTFB)
-* Eliminate render-blocking resources
+* Eliminate render-blocking resources: Soovitati lisada mitteolulistele JS failidele async attribuut, et leht ei peaks laadides ootama nende failide kohalejõudmist, ja CSS failide meediatüübi täpsustamist, et ei peaks samuti ootama kõikide CSS failide laadimise järel. 
 * Minify JavaScript
 * Defer unused CSS
 
 **Mida võeti kasutusele:**
-
+* Lisasin Bootstrapi ja Jquery JS failidele async omaduse, sest nad ei ole lehte algselt laadides vajalikud, vaid alles tulevad kasutuse käigus mängu. Seega ei pea leht ootama nende järel alguses. Ka CSS-s eemaldasin mõttetuid ridu, kui võimalik, eraldasin media CSS-i eraldi faili, et ei peaks neid ridu läbima iga lehe laadimisel.
+ 
 
 ***
