@@ -15,13 +15,15 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * Estimated Input Latency: 10 ms (_hea_)
 
 **Mida soovitati teha:**
-* Reduce server response times (TTFB)
-* Eliminate render-blocking resources: Soovitati lisada mitteolulistele JS failidele async attribuut, et leht ei peaks laadides ootama nende failide kohalejõudmist, ja CSS failide meediatüübi täpsustamist, et ei peaks samuti ootama kõikide CSS failide laadimise järel. 
-* Minify JavaScript
-* Defer unused CSS
+1. Reduce server response times (TTFB)
+2. Eliminate render-blocking resources: Soovitati lisada mitteolulistele JS failidele async attribuut, et leht ei peaks laadides ootama nende failide kohalejõudmist, ja CSS failide meediatüübi täpsustamist, et ei peaks samuti ootama kõikide CSS failide laadimise järel. 
+3. Minify JavaScript
+4. Defer unused CSS
 
 **Mida võeti kasutusele:**
-* Lisasin Bootstrapi ja Jquery JS failidele async omaduse, sest nad ei ole lehte algselt laadides vajalikud, vaid alles tulevad kasutuse käigus mängu. Seega ei pea leht ootama nende järel alguses. Ka CSS-s eemaldasin mõttetuid ridu, kui võimalik, eraldasin media CSS-i eraldi faili, et ei peaks neid ridu läbima iga lehe laadimisel.
+* Lisasin Bootstrapi ja Jquery JS failidele async omaduse, sest nad ei ole lehte algselt laadides vajalikud, vaid alles tulevad kasutuse käigus mängu. Seega ei pea leht ootama nende järel alguses. Ka CSS-s eemaldasin mõttetuid ridu, kui võimalik, eraldasin media CSS-i eraldi faili, et ei peaks neid ridu läbima iga lehe laadimisel. (2)
+* Eemaldasin kasutamata Bootstrapi CSS faili, sest see oli märkamata jäänud ja pikendas lehe laadimisaega. (4)
+* 
  
 
 ***
