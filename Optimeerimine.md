@@ -23,7 +23,7 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 **Mida võeti kasutusele:**
 * Lisasin Bootstrapi ja Jquery JS failidele async omaduse, sest nad ei ole lehte algselt laadides vajalikud, vaid alles tulevad kasutuse käigus mängu. Seega ei pea leht ootama nende järel alguses. Ka CSS-s eemaldasin mõttetuid ridu, kui võimalik, eraldasin media CSS-i eraldi faili, et ei peaks neid ridu läbima iga lehe laadimisel. (2)
 * Ei eemaldanud Bootstrapi CSS faili, sest tegelikkuses määrab see enamuse lehe välimusest. Asendasin aga kõik Jquery ja Bootstrapiga seotud failid minified versioonideks. (4, 3)
-* 
+* Minifyisin esilehega seotud JS faili (võitsin 1010b) ja CSS faili (648b). Mififyimine teeb faili kompaktsemaks, mistõttu tema laadimine võtab vähem aega (seega ka lehe laadimine). Sama kordasin ülejäänud meie poolt loodud CSS ja JS failidega. (3)
 
 ### Pingdom testi algandmed:
 * Performance grade: 91
