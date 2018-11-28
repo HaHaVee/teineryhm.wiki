@@ -5,7 +5,7 @@ Kirjas lahendused, mida soovitati kasutada lehe optimeerimiseks või mille kasut
 Kirjas, kas eeltoodud lahendused võeti kasutusele või mitte. Igal lahendusel, mida kasutusele ei võetud, peab olema juures põhjendus, miks seda ei kasutatud. Igal lahendusel, mis võeti kasutusele, peab olema juures põhjendus, miks see kasutusele võeti (st. kui palju see mõjutas esimeses punktis toodud näitajaid).
 Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võrreldes algseisuga.
 
-**Google Pagespeed algandmed:**
+### Google Pagespeed algandmed:
 * Kiiruse skoor: 67 (_keskmine_)
 * First Contentful Paint: 2.9 s (_keskmine_)
 * Speed Index: 11.3 s (_halb_)
@@ -24,6 +24,23 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * Lisasin Bootstrapi ja Jquery JS failidele async omaduse, sest nad ei ole lehte algselt laadides vajalikud, vaid alles tulevad kasutuse käigus mängu. Seega ei pea leht ootama nende järel alguses. Ka CSS-s eemaldasin mõttetuid ridu, kui võimalik, eraldasin media CSS-i eraldi faili, et ei peaks neid ridu läbima iga lehe laadimisel. (2)
 * Ei eemaldanud Bootstrapi CSS faili, sest tegelikkuses määrab see enamuse lehe välimusest. Asendasin aga kõik Jquery ja Bootstrapiga seotud failid minified versioonideks. (4, 3)
 * 
- 
+
+### Pingdom testi algandmed:
+* Performance grade: 91
+* load time: 7.66 s
+* page size: 138.7 KB
+* requests: 8
+
+**Mida soovitati teha:**
+1. Add Expires headers
+2. Compress components with gzip
+3. Use CDN
+
+**Mida võeti kasutusele:**
+* Cache lubab vähendada ressursside laadimisaega ning gzip vähendab failide suuruseid, mistõttu lisasin GET meetodidesse:
+`res.setHeader('Cache-Control', 'private, max-age=25920');
+	res.setHeader('Content-Encoding', 'gzip');` (1, 2)
+
+
 
 ***
