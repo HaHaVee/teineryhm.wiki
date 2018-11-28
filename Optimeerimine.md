@@ -40,6 +40,13 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * Cache lubab vähendada ressursside laadimisaega ning gzip vähendab failide suuruseid, mistõttu lisasin GET meetodidesse:
 `res.setHeader('Cache-Control', 'private, max-age=25920');` ning samuti lisasin NPM Compression middleware'i, mis kasutab gzipi. (1, 2)
 
+### GTmetrix algandmed:
+* PageSpeed skoor A
+* YSlow skoor A
+* Fully loaded time: 0.8 s
+* Total Page Size: 140 KB
+* Requests: 8
+
 
 
 ***
