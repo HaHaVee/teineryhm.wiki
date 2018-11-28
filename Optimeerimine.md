@@ -47,6 +47,12 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * Total Page Size: 140 KB
 * Requests: 8
 
+**Mida soovitati teha:**
+1. Minify Javascript
+2. Defer parsing of Javascript
+
+**Mida võeti kasutusele:**
+* Minifysin kõik JS failid (eelnevalt juba PageSpeedi jaoks) (1) ning defer-i asemel kasutasin async attribuuti CDN JS failide jaoks.
 
 
 ***
