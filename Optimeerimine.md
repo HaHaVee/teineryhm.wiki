@@ -38,8 +38,7 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 
 **Mida võeti kasutusele:**
 * Cache lubab vähendada ressursside laadimisaega ning gzip vähendab failide suuruseid, mistõttu lisasin GET meetodidesse:
-`res.setHeader('Cache-Control', 'private, max-age=25920');
-	res.setHeader('Content-Encoding', 'gzip');` (1, 2)
+`res.setHeader('Cache-Control', 'private, max-age=25920');` ning samuti lisasin NPM Compression middleware'i, mis kasutab gzipi. (1, 2)
 
 
 
