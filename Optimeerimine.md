@@ -43,6 +43,12 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * page size: 138.7 KB
 * requests: 8
 
+### Pingdom testi lõppandmed:
+* Performance grade: 94
+* load time: 472 ms
+* page size: 70.5 KB
+* requests: 8
+
 **Mida soovitati teha:**
 1. Add Expires headers
 2. Compress components with gzip
@@ -58,6 +64,13 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * YSlow skoor A
 * Fully loaded time: 0.8 s
 * Total Page Size: 140 KB
+* Requests: 8
+
+### GTmetrix lõppandmed:
+* PageSpeed skoor A
+* YSlow skoor A
+* Fully loaded time: 0.9 s
+* Total Page Size: 73.2 KB
 * Requests: 8
 
 **Mida soovitati teha:**
