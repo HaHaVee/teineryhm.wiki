@@ -14,6 +14,15 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * First CPU Idle: 2.9 s (_hea_)
 * Estimated Input Latency: 10 ms (_hea_)
 
+### Google PageSpeed lõppandmed:
+* Kiiruse skoor: 98 (_hea_)
+* First Contentful Paint: 1.9 s (_hea_)
+* Speed Index: 2.1 s (_hea_)
+* Time to Interactive: 2.2 s (_hea_)
+* First Meaningful Paint: 2.0 s (_hea_)
+* First CPU Idle: 2.1 s (_hea_)
+* Estimated Input Latency: 10 ms (_hea_)
+
 **Mida soovitati teha:**
 1. Reduce server response times (TTFB)
 2. Eliminate render-blocking resources: Soovitati lisada mitteolulistele JS failidele async attribuut, et leht ei peaks laadides ootama nende failide kohalejõudmist, ja CSS failide meediatüübi täpsustamist, et ei peaks samuti ootama kõikide CSS failide laadimise järel. 
@@ -41,7 +50,7 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 
 **Mida võeti kasutusele:**
 * Cache lubab vähendada ressursside laadimisaega ning gzip vähendab failide suuruseid, mistõttu lisasin GET meetodidesse:
-`res.setHeader('Cache-Control', 'private, max-age=25920');` ning samuti lisasin NPM Compression middleware'i, mis kasutab gzipi. (1, 2)
+`res.setHeader('Cache-Control', 'private, max-age=25920');` ning samuti lisasin NPM Compression middleware'i, mis kasutab gzipi. Expires header siin kasu ei too, sest expires ja max-age attribuutide olemasolul on max-age attribuudil prioriteet ning jooksutatakse tema.  (1, 2)
 * Kasutame juba suurimate ressursside puhul CDN valikuid (bootstrap ressurssid).
 
 ### GTmetrix algandmed:
@@ -56,7 +65,8 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 2. Defer parsing of Javascript
 
 **Mida võeti kasutusele:**
-* Minifysin kõik JS failid (eelnevalt juba PageSpeedi jaoks) (1) ning defer-i asemel kasutasin async attribuuti CDN JS failide jaoks.
+* Minifysin kõik JS failid (eelnevalt juba PageSpeedi jaoks) (1) ning defer-i asemel kasutasin async attribuuti CDN JS failide jaoks. (2)
+
 
 
 ***
