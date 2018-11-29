@@ -23,7 +23,10 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 **Mida võeti kasutusele:**
 * Lisasin Bootstrapi ja Jquery JS failidele async omaduse, sest nad ei ole lehte algselt laadides vajalikud, vaid alles tulevad kasutuse käigus mängu. Seega ei pea leht ootama nende järel alguses. Ka CSS-s eemaldasin mõttetuid ridu, kui võimalik, eraldasin media CSS-i eraldi faili, et ei peaks neid ridu läbima iga lehe laadimisel. (2)
 * Ei eemaldanud Bootstrapi CSS faili, sest tegelikkuses määrab see enamuse lehe välimusest. Asendasin aga kõik Jquery ja Bootstrapiga seotud failid minified versioonideks. (4, 3)
-* Minifyisin esilehega seotud JS faili (võitsin 1010b) ja CSS faili (648b). Mififyimine teeb faili kompaktsemaks, mistõttu tema laadimine võtab vähem aega (seega ka lehe laadimine). Sama kordasin ülejäänud meie poolt loodud CSS ja JS failidega. (3)
+* Minifyisin esilehega seotud JS faili (võitsin avalehel 1010b) ja CSS faili (648b). Mififyimine teeb faili kompaktsemaks, mistõttu tema laadimine võtab vähem aega (seega ka lehe laadimine). Sama kordasin ülejäänud meie poolt loodud CSS ja JS failidega. (3)
+
+**Mida ei võetud kasutusele:**
+1. Esimest soovitust ei võetud kasutusele Heroku iseärasuste pärast. Kuna Herokus on meil tasuta konto, siis mingi aeg peale serveri mittekasutust laeb Heroku lehe ressurssid n-ö maha. Seega kui üle mõninga aja jälle lehele minna, läheb alguses kauem aega, sest tasuta kontoga Heroku laeb kõik ressurssid uuesti üles. See juhtus ka PageSpeed testi jooksul ning on tasuta konto puhul vältimatu.
 
 ### Pingdom testi algandmed:
 * Performance grade: 91
@@ -39,6 +42,7 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 **Mida võeti kasutusele:**
 * Cache lubab vähendada ressursside laadimisaega ning gzip vähendab failide suuruseid, mistõttu lisasin GET meetodidesse:
 `res.setHeader('Cache-Control', 'private, max-age=25920');` ning samuti lisasin NPM Compression middleware'i, mis kasutab gzipi. (1, 2)
+* Kasutame juba suurimate ressursside puhul CDN valikuid (bootstrap ressurssid).
 
 ### GTmetrix algandmed:
 * PageSpeed skoor A
