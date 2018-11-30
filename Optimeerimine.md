@@ -15,13 +15,13 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * Estimated Input Latency: 10 ms (_hea_)
 
 ### Google PageSpeed lõppandmed:
-* Kiiruse skoor: 98 (_hea_)
-* First Contentful Paint: 1.9 s (_hea_)
-* Speed Index: 2.1 s (_hea_)
-* Time to Interactive: 2.2 s (_hea_)
-* First Meaningful Paint: 2.0 s (_hea_)
-* First CPU Idle: 2.1 s (_hea_)
-* Estimated Input Latency: 10 ms (_hea_)
+* Kiiruse skoor: 98 (_hea_) **Areng 31 punkti võrra**
+* First Contentful Paint: 1.9 s (_hea_) **Areng 1 s võrra**
+* Speed Index: 2.1 s (_hea_) **Areng 9 s võrra**
+* Time to Interactive: 2.2 s (_hea_) **Areng 0.8 s võrra**
+* First Meaningful Paint: 2.0 s (_hea_) **Areng 0.9 s võrra**
+* First CPU Idle: 2.1 s (_hea_) **Areng 0.8 s võrra**
+* Estimated Input Latency: 10 ms (_hea_) **Ei muutunud**
 
 **Mida soovitati teha:**
 1. Reduce server response times (TTFB)
@@ -44,10 +44,10 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * requests: 8
 
 ### Pingdom testi lõppandmed:
-* Performance grade: 94
-* load time: 472 ms
-* page size: 70.5 KB
-* requests: 8
+* Performance grade: 94 **Areng 3 p võrra**
+* load time: 472 ms **Areng 16-kordne**
+* page size: 70.5 KB **Ligikaudu 2-kordne areng**
+* requests: 8 **Jäi samaks**
 
 **Mida soovitati teha:**
 1. Add Expires headers
@@ -67,11 +67,11 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * Requests: 8
 
 ### GTmetrix lõppandmed:
-* PageSpeed skoor A
-* YSlow skoor A
-* Fully loaded time: 0.9 s
-* Total Page Size: 73.2 KB
-* Requests: 8
+* PageSpeed skoor A **Jäi samaks**
+* YSlow skoor A **Jäi samaks**
+* Fully loaded time: 0.9 s **Halvenes 0.1 s võrra**
+* Total Page Size: 73.2 KB **Paranes ligikaudu 2 korda**
+* Requests: 8 **Jäi samaks**
 
 **Mida soovitati teha:**
 1. Minify Javascript
@@ -81,5 +81,6 @@ Kirjas rakenduse optimeerimisele järgnenud seisu näitajad ja saadud võit võr
 * Minifysin kõik JS failid (eelnevalt juba PageSpeedi jaoks) (1) ning defer-i asemel kasutasin async attribuuti CDN JS failide jaoks. (2)
 
 
-
 ***
+
+
