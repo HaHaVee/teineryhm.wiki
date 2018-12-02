@@ -52,9 +52,24 @@ client.sleep(10)
 ```
 ### Graafikud ja tabelid
 Virtuaaltesti läbiviimise lõpuks saime järgmised tulemused: 
+
+***
+
 ![VU load time ja VUs active graafik](https://i.imgur.com/GqI1ZGi.png)
+
+***
+
 ![Page1+Page2](https://i.imgur.com/m5cgvzD.png)
+
+***
+
 ![Page 3+Page 4](https://i.imgur.com/AunA9kd.png)
+
+***
+
 ![Pages data](https://i.imgur.com/jrIihjW.png)
+
+***
+
 ![Overall](https://i.imgur.com/CFOMhI1.png)
 
