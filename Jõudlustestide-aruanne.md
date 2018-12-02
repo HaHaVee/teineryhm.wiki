@@ -1,4 +1,5 @@
 Jõudlusteste tegime loadimpact.com-is.
+
 User scenario script oli järmgine: 
 ```
 http.page_start("Page 1")
