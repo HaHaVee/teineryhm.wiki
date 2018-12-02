@@ -1,6 +1,6 @@
 Jõudlusteste tegime loadimpact.com-is.
 
-User scenario script oli järmgine: 
+### User scenario
 ```
 http.page_start("Page 1")
 http.request_batch({
