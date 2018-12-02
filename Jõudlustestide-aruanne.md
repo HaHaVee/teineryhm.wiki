@@ -48,3 +48,7 @@ http.page_end("Page 4")
 
 client.sleep(10)
 ```
+### Jõudlustesti kirjeldus
+Testi tegime 5 minuti jooksul ja maksimaalseks virtuaalkasutajate arvuks oli 20. Esimese 1 minuti jooksul kasvas kasutajate arv 1st 20ni ning viimased 4 minutit oli pidevalt 20 virtuaalkasutajat. Virtuaaltesti läbiviimise lõpuks saime järgmised tulemused: 
+![VU load time ja VUs active graafik](https://imgur.com/a/ApmDmOx)
+
