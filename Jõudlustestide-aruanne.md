@@ -73,3 +73,7 @@ Virtuaaltesti läbiviimise lõpuks saime järgmised tulemused:
 
 ![Overall](https://i.imgur.com/CFOMhI1.png)
 
+***
+
+## Analüüs
+Testide tulemusena saime teada, et meie veebirakenduse lehed kaks, kolm ja neli , ehk [Contract Overview](https://blooming-mesa-29689.herokuapp.com/second) , [Tenant selection](https://blooming-mesa-29689.herokuapp.com/third) ja [Overview](https://blooming-mesa-29689.herokuapp.com/fourth) lehed võtsid virutaalkasutajatel üleslaadimiseks keskmiselt kõik võrdselt ühevähe aega, ehk 17-18ms. Keskmiselt peaaegu kaks korda rohkem aega üleslaadimiseks, 30ms, läks aga esimesel lehel, ehk [Contract creation](https://blooming-mesa-29689.herokuapp.com/) lehel. See on tegelikult ka loogiline, kuna esimese lehe [Javascript fail](https://blooming-mesa-29689.herokuapp.com/scripts/landing.js) on teiste lehtede js failidest palju mahukam.
