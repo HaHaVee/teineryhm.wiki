@@ -1,4 +1,6 @@
-Automaattestide sooritamiseks kasutasime tarkvara WebdriverIO.
+Automaattestide sooritamiseks kasutasime tarkvara **WebdriverIO**.
+
+Testi kasutamiseks tuleb faili "homepage.js" sisestada oma Google'i kasutaja ja parool, kõik testid sisse kommenteerida ning seejärel käivitada käsureal käsk "npm test", mis annab tulemused 1-3 minutit peale käsu käivitamist.
 
 ![esimene automaattest](https://i.imgur.com/vWpo8We.jpg)
 ![teine automaattest](https://i.imgur.com/Dau4rVB.jpg)
