@@ -3,10 +3,11 @@ Automaattestide sooritamiseks kasutasime tarkvara WebdriverIO.
 ![esimene automaattest](https://i.imgur.com/vWpo8We.jpg)
 ![teine automaattest](https://i.imgur.com/Dau4rVB.jpg)
 
-===========
+***
 KOODI ALGUS
-===========
+***
 
+```
 var assert = require('assert');
 describe('Securebadger homepage', function(){
 	it('Has the right title', function(){
@@ -152,11 +153,14 @@ describe('/login', function(){
 		assert.equal(title, 'Registreerimine');
 	});
 });
-
-==========
+```
+***
 KOODI LÕPP
-==========
+***
 
-**## Analüüs**
 
-Testide tulemused vastasid eeldustele ehk kõik testid läbiti edukalt. Testimata jäi smartID leht, sest automaattest ei suutnud leida <pre> tagi, mille kaudu elemendi teksti saada (kas isLoggedIn: true/false). Oleksime võinud kodulehel rohkem inpute testide, sest nt. täpitähtede korral loetakse sisend valeks.
+**Analüüs**
+
+Testide tulemused vastasid eeldustele ehk kõik testid läbiti edukalt. Testimata jäi smartID leht, sest automaattest ei suutnud leida < pre > tagi, mille kaudu elemendi teksti saada (kas isLoggedIn: true/false). Oleksime võinud kodulehel rohkem inpute testida, sest näiteks täpitähtede korral loetakse sisend valeks.
+Google'i kasutajaga sisselogimise automaattestimine osutus keeruliseks, sest Google tahtis mõnikord sisselogimisel lisainfot, seega script ei toiminud ootuspäraselt.
+Testide kirjeldusi saab näha eespool postitatud kuvatõmmistelt.
